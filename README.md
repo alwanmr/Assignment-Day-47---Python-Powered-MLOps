@@ -370,4 +370,4 @@ If this pipeline were deployed for a real production business, I would replace l
 
 ## 9. Demo Video
 
-- **Demo Video (≤ 5 min):** `https://drive.google.com/drive/folders/1lIXhFxIkhd7zLjVxxCth4tPG8Typcud6?usp=sharing`
+- **Demo Video (≤ 5 min):** `<https://drive.google.com/drive/folders/1lIXhFxIkhd7zLjVxxCth4tPG8Typcud6?usp=sharing>`
