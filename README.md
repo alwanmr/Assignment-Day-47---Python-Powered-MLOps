@@ -350,7 +350,8 @@ Formal statistical drift tests (`PSI`, `KS`, `Chi-Square`) are kept in the offli
 
    Sample lines:
    ```json
-   // Paste 2–3 real redacted JSON log lines from `docker compose logs --tail 20 api` here
+house-price-api  | {"timestamp_utc": "2026-12-17T16:38:51.699569+00:00", "level": "INFO", "logger": "app.main", "event": "prediction_completed", "service": "house-price-api", "request_id": "0aa79f58-3ed3-4a8b-bfaf-28b5f6b8d092", "message": "Prediction completed", "model_name": "house-price-lasso", "model_version": "3", "model_alias": "champion", "run_id": "e2f81a67c490485bb0d95a8aa2f8ee1c", "predicted_sale_price": 254974.56, "inference_latency_ms": 35.62, "key_features": {"GrLivArea": 1685.0, "TotalBsmtSF": 1685.0, "OverallQual": 8.0}}
+house-price-api  | {"timestamp_utc": "2026-12-17T16:38:51.700348+00:00", "level": "INFO", "logger": "app.main", "event": "http_request", "service": "house-price-api", "request_id": "0aa79f58-3ed3-4a8b-bfaf-28b5f6b8d092", "message": "HTTP request completed", "method": "POST", "path": "/predict", "endpoint": "/predict", "status_code": 200, "latency_ms": 37.2}
    ```
 
 6. **Grafana Dashboard (Request Rate, p95 Latency, Error Rate, Model Version, Feature & Prediction Distributions):**
