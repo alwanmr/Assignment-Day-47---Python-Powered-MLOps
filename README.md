@@ -111,7 +111,7 @@ house-price-prediction-mlops/
 
 **Windows (PowerShell):**
 ```powershell
-git clone <YOUR_PUBLIC_REPO_URL>
+git clone https://github.com/alwanmr/Assignment-Day-47---Python-Powered-MLOps
 cd house-price-prediction-mlops
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -121,7 +121,7 @@ Copy-Item .env.example .env
 
 **macOS / Linux (Bash):**
 ```bash
-git clone <YOUR_PUBLIC_REPO_URL>
+git clone https://github.com/alwanmr/Assignment-Day-47---Python-Powered-MLOps
 cd house-price-prediction-mlops
 python3 -m venv .venv
 source .venv/bin/activate
