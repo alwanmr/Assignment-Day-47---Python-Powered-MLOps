@@ -172,7 +172,7 @@ Read `ADMIN_TOKEN` from `.env` without echoing it to logs, promote Version 2, ve
 
 **Windows (PowerShell):**
 ```powershell
-$ADMIN_TOKEN = (Get-Content .env \vert{} Where-Object {$_ -match '^ADMIN_TOKEN=' }) -replace '^ADMIN_TOKEN=', ''
+$ADMIN_TOKEN = (Get-Content .env | Where-Object {$_ -match '^ADMIN_TOKEN=' }) -replace '^ADMIN_TOKEN=', ''
 
 # Load @champion (v1) into running API & verify auth guards + /predict
 python -m scripts.smoke_test --test-auth --admin-token $ADMIN_TOKEN --expected-version 1 --expected-alias champion
